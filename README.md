@@ -10,6 +10,8 @@ Run Project: npm run dev
 
 Open http://localhost:5173  in your browser.
 
+Live link of the project: https://ai-resume-analyzer-five-omega.vercel.app/auth?next=/
+
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ⚙️ Tech Stack
